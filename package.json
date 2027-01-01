@@ -47,7 +47,7 @@
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^25.5.0",
-    "@vercel/ncc": "^0.44.0",
+    "@vercel/ncc": "^0.45.1",
     "chai": "^6.2.2",
     "mocha": "^12.0.2",
     "rimraf": "^6.1.7",
